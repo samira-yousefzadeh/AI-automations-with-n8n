@@ -16,8 +16,8 @@ Each automation demonstrates how to blend **automation + AI reasoning + human co
 | Area | Workflow | Description | Tools |
 |------|-----------|--------------|--------|
 | **Communication** | `outlook_ai_summary_notion.json` | Summarizes Outlook emails using AI and logs insights in Notion | n8n, OpenAI, Notion |
-| **Communication** | `send_email_draft.json` | Sends pre-approved Notion drafts through Outlook | n8n, Notion, Outlook |
-| **Chatbot** | `chatbot_workflow.json` | Conversational bot powered by GPT, can pull Notion/Outlook data | n8n, OpenAI, Slack |
+| **Communication** | `send_email_draft.json` | Sends pre-approved Notion drafts through Outlook | n8n, Notion, Code, Outlook |
+| **Chatbot** | `chatbot_workflow.json` | Conversational bot powered by GPT, can pull Notion/Outlook data | n8n, OpenAI, Gemini |
 | **Analytics** | `social_media_report.json` | Generates automated weekly reports for Twitter/LinkedIn | n8n, OpenAI, Google Sheets, APIs |
 
 ---
